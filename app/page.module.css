@@ -1,0 +1,72 @@
+.page {
+  min-height: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at 10% 10%, #f5f9ff 0%, transparent 35%),
+    radial-gradient(circle at 90% 90%, #ecfff5 0%, transparent 35%),
+    linear-gradient(140deg, #f8fbff 0%, #eef4fb 55%, #e8f0f9 100%);
+}
+
+.main {
+  width: min(1120px, 100%);
+  display: grid;
+  gap: 20px;
+}
+
+.header {
+  display: grid;
+  gap: 10px;
+}
+
+.kicker {
+  display: inline-flex;
+  width: fit-content;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #1d6f42;
+  background: #dff5e9;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.header h1 {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #152333;
+}
+
+.description {
+  max-width: 70ch;
+  color: #3c5063;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.chartCard {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid #d6e1ee;
+  border-radius: 20px;
+  box-shadow: 0 22px 50px rgba(18, 49, 81, 0.12);
+  padding: 14px;
+}
+
+.chartCard svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .page {
+    padding: 24px 12px;
+  }
+
+  .chartCard {
+    padding: 10px;
+  }
+}
